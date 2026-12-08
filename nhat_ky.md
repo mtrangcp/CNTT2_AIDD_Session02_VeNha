@@ -40,10 +40,5 @@ Ba thông báo lỗi theo bảng phần C của đề là `Tiêu đề phải l�
 
 ## Phần D
 
-<<<<<<< HEAD
-Phần D dành cho người học tự làm theo mức AI-0. Sau khi tự viết và chạy đủ 14 test qua, ghi dòng D trong bảng với điểm lưu là commit ngay trước commit phần D.
-=======
 Phần D
 Tự viết bản đầu của phần D. Sau khi kiểm thử ở các trường hợp ngoài bộ test có sẵn, thấy kết quả chưa tối ưu logic nên có sửa lại.
-
-> > > > > > > f9f8a51 (done)
